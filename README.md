@@ -28,14 +28,14 @@ Xem mô hình IFC, dán ảnh bay lên địa hình, gộp nhiều mô hình, xu
 ## 3. Xem IFC
 
 Mở: "Mở IFC" (chọn được nhiều tệp). "Gần đây" mở lại nhanh. "Dự án" đặt tên cho bộ tệp đang mở.  
-Chuột: trái xoay, giữa kéo, lăn phóng vào chỗ con trỏ. Bấm đối tượng: tự zoom tới, xem thuộc tính bên phải  
+Chuột: trái xoay, giữa kéo, lăn phóng vào chỗ con trỏ. Bấm đối tượng để xem thuộc tính bên phải; muốn tới gần thì chuột phải > Zoom tới (hoặc bấm đúp trên cây)  
 (bấm đúp một dòng để chép). Giữ Ctrl rồi bấm để chọn nhiều.  
 Bên trái: cây cấu trúc (có ô Tìm) và danh sách Lớp.  
 
 Thanh công cụ:
 
 - 3D, Bằng, Đứng, Bên: các góc nhìn.
-- Ẩn, Chỉ hiện, Hiện hết. "Bóng mờ": phần đã ẩn vẫn hiện mờ.
+- Ẩn, Chỉ hiện, Hiện hết (hiện lại mọi thứ, bỏ cả làm mờ và trong suốt). "Bóng mờ": phần đã ẩn vẫn hiện mờ.
 - Tọa độ, Đo dài, Xóa đo: đo trên mô hình, tự bắt đỉnh gần nhất.
 - Mặt cắt: cắt ngang tuyến, dọc tuyến hoặc cắt bằng; kéo thanh trượt; "Đảo phía" để đổi phần giữ lại.
 - Phủ ảnh: phủ ảnh bay gốc lên địa hình để xem và chụp cho rõ. Lần đầu mất vài phút, lần sau mở là có ngay.
