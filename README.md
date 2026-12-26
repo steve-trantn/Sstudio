@@ -4,7 +4,7 @@
 
 ### [⬇ Tải S-Studio 1.0](https://github.com/steve-trantn/Sstudio/releases/download/v1.0/S-Studio_1.0.zip) &nbsp;(257 MB, Windows 10/11 64 bit)
 
-![Giao diện S-Studio với mô hình cầu mẫu](docs/giao_dien.png)
+![Giao diện S-Studio: mô hình tuyến đường trên nền ảnh bay](docs/giao_dien.jpg)
 
 | | |
 |---|---|
@@ -13,7 +13,6 @@
 | **Ảnh bay** | Lấy ảnh nền theo tỉnh, phủ ảnh lên địa hình, xuất IFC có ảnh |
 | **Bàn giao** | Gộp nhiều mô hình, xuất HTML 3D bấm đúp là xem, kiểm IFC trước khi giao |
 
-*Ảnh chụp dùng mô hình cầu mẫu tự dựng.*
 
 ## Chạy
 
