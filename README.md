@@ -1,11 +1,19 @@
 # S-Studio
 
-Xem mô hình IFC, dán ảnh bay lên địa hình, gộp nhiều mô hình, xuất HTML 3D, kiểm IFC trước khi giao. Windows 10/11 64 bit, không cần cài thêm phần mềm.
+**Xem và bàn giao mô hình IFC trên Windows, giao diện tiếng Việt, không cần cài thêm phần mềm nào.**
 
-## Tải về
+### [⬇ Tải S-Studio 1.0](https://github.com/steve-trantn/Sstudio/releases/download/v1.0/S-Studio_1.0.zip) &nbsp;(257 MB, Windows 10/11 64 bit)
 
-[Tải S-Studio bản mới nhất](https://github.com/steve-trantn/Sstudio/releases/latest) (tệp zip trong mục Assets).
+![Giao diện S-Studio với mô hình cầu mẫu](docs/giao_dien.png)
 
+| | |
+|---|---|
+| **Xem mô hình** | Cây cấu trúc, thuộc tính, ẩn / hiện, bóng mờ, độ trong suốt từng lớp |
+| **Kiểm tra nhanh** | Mặt cắt, đo tọa độ, cao độ, chiều dài |
+| **Ảnh bay** | Lấy ảnh nền theo tỉnh, phủ ảnh lên địa hình, xuất IFC có ảnh |
+| **Bàn giao** | Gộp nhiều mô hình, xuất HTML 3D bấm đúp là xem, kiểm IFC trước khi giao |
+
+*Ảnh chụp dùng mô hình cầu mẫu tự dựng.*
 
 ## Chạy
 
