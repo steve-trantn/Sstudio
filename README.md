@@ -2,7 +2,7 @@
 
 **Xem và bàn giao mô hình IFC trên Windows, giao diện tiếng Việt, không cần cài thêm phần mềm nào.**
 
-### [⬇ Tải S-Studio 1.0](https://github.com/steve-trantn/Sstudio/releases/download/v1.0/S-Studio_1.0.zip) &nbsp;(257 MB, Windows 10/11 64 bit)
+### [⬇ Tải S-Studio 1.1](https://github.com/steve-trantn/Sstudio/releases/download/v1.1/S-Studio_1.1.zip) &nbsp;(265 MB, Windows 10/11 64 bit)
 
 ![Giao diện S-Studio: mô hình tuyến đường trên nền ảnh bay](docs/giao_dien.jpg)
 
@@ -10,7 +10,7 @@
 |---|---|
 | **Xem mô hình** | Cây cấu trúc, thuộc tính, ẩn / hiện, bóng mờ, độ trong suốt từng lớp |
 | **Kiểm tra nhanh** | Mặt cắt, đo tọa độ, cao độ, chiều dài |
-| **Ảnh bay** | Lấy ảnh nền theo tỉnh, phủ ảnh lên địa hình, xuất IFC có ảnh |
+| **Ảnh bay** | Lấy ảnh nền theo tỉnh, phủ ảnh lên địa hình, cắt địa hình theo công trình, xuất IFC có ảnh |
 | **Bàn giao** | Gộp nhiều mô hình, xuất HTML 3D bấm đúp là xem, kiểm IFC trước khi giao |
 
 
@@ -28,8 +28,12 @@
 
 - Thêm các tệp IFC, chọn ảnh bay (GeoTIFF, hoặc .jpg kèm .jgw cùng tên), chọn lớp địa hình.
 - "Dán ảnh và gộp mô hình": ra tệp .glb. "Xuất IFC có ảnh": ra tệp _ANH.ifc trong thư mục IFC_CO_ANH.
+- "Độ nét": Nét (bằng ảnh gốc, tệp lớn nhất), Vừa (ô 30 cm), Nhẹ (ô 50 cm).
+- "Chia tệp": Mỗi km một tệp, Một tệp duy nhất, hoặc Nhiều tệp nhỏ (khi phần mềm xem IFC mở tệp lớn bị trống khung).
+- "Cắt địa hình theo IFC": chọn IFC công trình, điền khoảng rộng thêm (m). Địa hình và ảnh chỉ giữ phần quanh công trình đó, tệp gốc không bị sửa.
 - Địa hình lớn: điền "Làm thử ô (m)", ví dụ 300, để thử trước.
-- IFC và ảnh phải cùng hệ tọa độ, cùng kinh tuyến trục.
+- IFC có khai báo tọa độ (IfcMapConversion) thì tự dời, xoay về đúng vị trí thật.
+- Ảnh phải cùng kinh tuyến trục với IFC.
 - IFC chỉ lưu màu từng tam giác nên soi gần sẽ kém nét hơn ảnh gốc.
 
 ## 3. Xem IFC
@@ -38,6 +42,9 @@ Mở: "Mở IFC" (chọn được nhiều tệp). "Gần đây" mở lại nhanh
 Chuột: trái xoay, giữa kéo, lăn phóng vào chỗ con trỏ. Bấm đối tượng để xem thuộc tính bên phải; muốn tới gần thì chuột phải > Zoom tới (hoặc bấm đúp trên cây)  
 (bấm đúp một dòng để chép). Giữ Ctrl rồi bấm để chọn nhiều.  
 Bên trái: cây cấu trúc (có ô Tìm) và danh sách Lớp.  
+
+"Cấu hình" (góc phải): Tự động, Máy nhẹ (không hiện cốt thép) hoặc Máy mạnh (đủ chi tiết, đọc nhiều tệp cùng lúc).  
+Tệp đã mở được lưu sẵn trong máy (tối đa 8 mô hình, 2 GB), lần sau mở lại rất nhanh; xoá ở menu "Cấu hình".  
 
 Thanh công cụ:
 
@@ -64,3 +71,9 @@ Chuột phải lên mô hình: zoom tới, ẩn, chỉ hiện, ẩn cả lớp, 
 - Có bản mới thì góc dưới bên trái hiện nút "Cập nhật". Bấm vào, phần mềm tải về, đóng rồi tự mở lại.
 - Máy có hai card đồ họa: phần mềm tự chọn card rời (đổi ở Cài đặt Windows > Hiển thị > Đồ họa).
 - Mô hình .glb làm bằng bản cũ hơn có thể thiếu thông tin IFC.
+
+## Liên hệ
+
+**Ứng dụng AI vào công việc của doanh nghiệp:** đào tạo AI, làm app theo yêu cầu, triển khai BIM hạ tầng. S-Studio là một app được làm theo cách này.
+
+Nguyên (Steve Tran) · 0987 779 228 · [Facebook](https://web.facebook.com/s.trantrungnguyen)
