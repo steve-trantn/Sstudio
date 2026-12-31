@@ -43,8 +43,8 @@ Chuột: trái xoay, giữa kéo, lăn phóng vào chỗ con trỏ. Bấm đối
 (bấm đúp một dòng để chép). Giữ Ctrl rồi bấm để chọn nhiều.  
 Bên trái: cây cấu trúc (có ô Tìm) và danh sách Lớp.  
 
-"Cấu hình" (góc phải): Tự động, Máy nhẹ (không hiện cốt thép) hoặc Máy mạnh (đủ chi tiết, đọc nhiều tệp cùng lúc).  
-Tệp đã mở được lưu sẵn trong máy (tối đa 8 mô hình, 2 GB), lần sau mở lại rất nhanh; xoá ở menu "Cấu hình".  
+"Tốc độ mở" (góc phải): Tự động, Nhẹ (không hiện cốt thép) hoặc Đầy đủ (hiện hết chi tiết). Góc dưới ghi card đồ họa đang dùng.  
+Tệp đã mở được lưu sẵn trong máy (tối đa 8 mô hình, 2 GB), lần sau mở lại rất nhanh; xoá ở menu "Tốc độ mở".  
 
 Thanh công cụ:
 
